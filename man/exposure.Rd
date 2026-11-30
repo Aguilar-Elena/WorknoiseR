@@ -23,3 +23,10 @@ laeq_weekly(daily_laeq_d)
 }
 \value{\code{laeq_d()}, \code{laeq_d_multi()} and \code{laeq_s()} return a numeric level. \code{laeq_weekly()} returns a list with the normative five-day level, the energetic mean of valid exposure days and the number of valid days.}
 \description{Functions for daily and weekly occupational noise exposure calculations. / Funciones para el cálculo de la exposición diaria y semanal al ruido laboral.}
+\examples{
+laeq_d(85, duration_h = 4)
+laeq_d_multi(c(85, 90), c(4, 2))
+daily_levels <- c(83, 85, 82, 86, 84)
+laeq_s(daily_levels)
+laeq_weekly(daily_levels)
+}

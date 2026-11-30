@@ -28,3 +28,9 @@ snr_protection(lceq_t, snr, derating = 0)
 }
 \value{APV and HML return lists with intermediate and protected levels; SNR returns the protected level.}
 \description{Implements the hearing-protector calculation methods exposed by WorknoiseR. / Implementa los métodos de cálculo de protectores auditivos disponibles en WorknoiseR.}
+\examples{
+apv_protection(c(80, 80), c("63", "125"), c(20, 20), c(2, 2),
+  protector_frequencies = c("63", "125"))
+hml_protection(90, 94, H = 30, M = 25, L = 20)
+snr_protection(95, 25)
+}

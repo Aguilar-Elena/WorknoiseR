@@ -19,3 +19,6 @@ evaluate_rd286(
 }
 \value{A translated data frame summarising Spanish RD 286/2006 values.}
 \description{Backward-compatible wrapper fixed to the Spanish legal framework. For bilingual applications use \code{evaluate_noise_compliance()}, which automatically selects Directive 2003/10/EC in English.}
+\examples{
+evaluate_rd286(laeq_d = 84, lcpeak = 132, language = "es")
+}

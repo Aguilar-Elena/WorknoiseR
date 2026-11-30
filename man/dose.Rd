@@ -26,3 +26,8 @@ noise_dose(levels, durations_h, criterion_level = 85, exchange_rate = 3,
 }
 \value{Criterion parameters, allowable time, or dose percentage depending on the function used.}
 \description{Helpers for criterion/exchange-rate based occupational noise calculations. / Herramientas para cálculos de ruido laboral basados en nivel criterio y tasa de intercambio.}
+\examples{
+criterion_params("NIOSH")
+max_exposure_time(88)
+noise_dose(c(85, 88), c(4, 2))
+}

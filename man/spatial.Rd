@@ -38,3 +38,13 @@ barrier_segments_from_paths(df)
 }
 \value{A receiver level, grid data frame, contour data frame, inverse-estimation result list, or barrier-segment data frame.}
 \description{Shiny-independent spatial engine for WorknoiseR. / Motor espacial de WorknoiseR independiente de Shiny.}
+\examples{
+sources <- data.frame(x = 0, y = 0, Li = 90)
+receiver_level(1, 0, sources)
+grid <- noise_grid(sources, domain = c(0, 4, 0, 4), resolution = 1)
+noise_contours(grid, breaks = 85)
+measurements <- data.frame(x = c(1, 2), y = c(0, 0),
+  Lp = level_at_distance_free_field(90, c(1, 2)))
+estimate_source_levels(measurements, sources, start = 85)
+barrier_segments_from_paths(data.frame(x = c(1, 1), y = c(0, 2), group = 1))
+}

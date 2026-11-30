@@ -14,3 +14,7 @@ distance_for_level_free_field(level_1m, target_level)
 }
 \value{A numeric level or distance.}
 \description{Simple point-source free-field propagation utilities. / Utilidades de propagación en campo libre para fuentes puntuales.}
+\examples{
+level_at_distance_free_field(100, 10)
+distance_for_level_free_field(100, 80)
+}

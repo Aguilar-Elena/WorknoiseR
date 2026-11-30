@@ -6,6 +6,13 @@
 #' @param language Initial interface language: `"es"` or `"en"`.
 #' @param launch.browser Passed to `shiny::runApp()`.
 #' @param ... Additional arguments passed to `shiny::runApp()`.
+#' @return Invisibly returns NULL by default when the application stops.
+#'   If stopped with `shiny::stopApp(returnValue = ...)`, returns the supplied
+#'   object, whose class depends on the value passed to `stopApp()`.
+#' @examples
+#' if (interactive()) {
+#'   run_noise_app(language = "en")
+#' }
 #' @export
 run_noise_app <- function(language = worknoiser_language(), launch.browser = interactive(), ...) {
   language <- .worknoiser_lang(language)

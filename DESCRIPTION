@@ -25,20 +25,24 @@ Authors@R: c(
         comment = c(ORCID = "0000-0002-6373-5237")
     )
     )
-Description: Provides reproducible computational tools for occupational noise
-    exposure assessment and spatial noise modelling. The package implements
-    logarithmic sound-level addition, daily and weekly exposure calculations,
-    noise dose and maximum admissible exposure time, hearing-protector
-    calculations using APV, HML and SNR approaches, and regulatory assessment
-    helpers using Spanish Real Decreto 286/2006 and European Directive
-    2003/10/EC terminology. It also provides free-field propagation,
-    barrier-aware receiver calculations, spatial noise grids, noise contours,
-    approximate reverberation modelling and inverse estimation of source
-    levels. A Shiny application is included for interactive occupational-noise
-    calculations and mapping workflows, while the calculation core remains
-    independently callable and unit tested. User-facing messages and the
-    interactive application support both Spanish and English through a shared
-    internationalisation layer.
+Description: Calculates occupational noise exposure, noise dose and maximum
+    exposure times from sound levels and exposure durations, with criteria from
+    the National Institute for Occupational Safety and Health
+    <https://www.cdc.gov/niosh/docs/98-126/default.html> and the Occupational
+    Safety and Health Administration
+    <https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.95AppA>.
+    Estimates noise levels under hearing protectors using assumed protection
+    values (APV) by octave band, high-, medium- and low-frequency attenuation
+    values (HML), and the single number rating (SNR), as described by the
+    Spanish National Institute for Safety and Health at Work
+    <https://www.insst.es/documents/94886/193702/NTP+638+Estimaci%C3%B3n+de+la+atenuaci%C3%B3n+efectiva+de+los+protectores+auditivos..pdf/f444a3f3-bcea-4a75-a331-0f6cb6b46434>.
+    Compares exposure with action and limit values under Spanish Royal Decree
+    286/2006 <https://www.boe.es/eli/es/rd/2006/03/10/286> and European Union
+    Directive 2003/10/EC <https://eur-lex.europa.eu/eli/dir/2003/10/oj>.
+    Models free-field propagation, barrier attenuation and approximate
+    reverberation, calculates noise grids and contours, and estimates source
+    levels from receiver measurements. An optional 'shiny' application
+    supports interactive calculations and mapping in English and Spanish.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Language: en, es
