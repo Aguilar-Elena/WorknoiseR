@@ -10,3 +10,6 @@
 }
 \value{A numeric vector of weighted band levels.}
 \description{Applies the WorknoiseR octave-band A, C or Z weighting corrections. / Aplica las correcciones de ponderación A, C o Z por bandas de octava de WorknoiseR.}
+\examples{
+frequency_weighting(c(80, 80), c(500, 1000), weighting = "A")
+}

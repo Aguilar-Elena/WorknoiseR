@@ -21,3 +21,7 @@ evaluate_noise_compliance(
 }
 \value{A translated data frame summarising exposure action values and exposure limits.}
 \description{Uses Spanish Royal Decree 286/2006 automatically in Spanish and Directive 2003/10/EC automatically in English. The calculation thresholds are equivalent; EU peak values are additionally identified in pascals.}
+\examples{
+evaluate_noise_compliance(laeq_d = 84, lcpeak = 132,
+  language = "en", framework = "eu2003_10")
+}

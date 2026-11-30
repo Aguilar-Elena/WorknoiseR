@@ -9,3 +9,6 @@
 }
 \description{Internal/public helper for the shared bilingual message catalogue. / Función auxiliar para el catálogo bilingüe compartido de mensajes.}
 \value{A translated character scalar. / Una cadena de texto traducida.}
+\examples{
+worknoiser_translate("not_evaluated", language = "en")
+}
